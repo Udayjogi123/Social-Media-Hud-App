@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Social Media Hub</string>
+    <string name="app_title">Social Hub</string>
+    <string name="content_header">Your Post Content:</string>
+    <string name="post_text_hint">What\'s on your mind?</string>
+    <string name="image_header">Attach Image (Optional):</string>
+    <string name="selected_image_description">Selected image for the post</string>
+    <string name="select_image_button_text">Select Image</string>
+    <string name="platforms_header">Share to (Select All That Apply):</string>
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_twitter">X (Twitter)</string>
+    <string name="platform_instagram">Instagram</string>
+    <string name="platform_whatsapp">WhatsApp</string>
+    <string name="platform_other">Other Apps</string>
+    <string name="share_button_text">Share Post</string>
+</resources>
